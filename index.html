@@ -1,14 +1,30 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="page-is-loading">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="视觉设计师 / AI设计师 / 品牌设计师个人作品集" />
-    <title>XiaoY Portfolio</title>
+    <meta name="description" content="柯克峰的个人设计作品集，展示 UI/UX、视觉设计与 AI 创意项目。" />
+    <meta name="theme-color" content="#101010" />
+    <title>柯克峰 · 设计作品集</title>
+    <style>
+      .page-is-loading, .page-is-loading body { overflow: hidden; }
+      .page-loader { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; background: #000; opacity: 1; transition: opacity .5s ease; }
+      .page-loader.is-leaving { opacity: 0; }
+      .page-loader.is-hidden { display: none; }
+      .page-loader-dots { display: flex; gap: 12px; }
+      .page-loader-dots i { width: 10px; height: 10px; border-radius: 50%; background: #fff; animation: page-loader-bounce 1s linear infinite; }
+      .page-loader-dots i:nth-child(2) { animation-delay: .1s; }
+      .page-loader-dots i:nth-child(3) { animation-delay: .2s; }
+      .page-loader-dots i:nth-child(4) { animation-delay: .3s; }
+      @keyframes page-loader-bounce { 0%, 40%, 100% { transform: translateY(0); } 20% { transform: translateY(-80%); } }
+      @media (prefers-reduced-motion: reduce) { .page-loader { transition: none; } .page-loader-dots i { animation: none; } }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div class="page-loader" id="page-loader" role="status" aria-label="作品集加载中">
+      <div class="page-loader-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div id="root" aria-busy="true" inert></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
-ccb4068e-564a-4d05-8aab-c26b1c09581b.png

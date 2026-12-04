@@ -7,7 +7,6 @@ export default defineConfig({
     watch: {
       ignored: [
         '**/*.mp4',
-        '**/*.pdf',
       ],
     },
   },
