@@ -847,7 +847,7 @@ function Projects() {
                         <span className="portfolio-case-number" aria-hidden="true">{item.no}</span>
                         <h4>
                           <button type="button" className="portfolio-case-toggle" id={`case-toggle-${item.no}`} aria-expanded={isExpanded} aria-controls={`case-content-${item.no}`} onClick={() => { setHoveredProject(null); setExpandedProject(isExpanded ? null : item.no); }}>
-                            <span className="portfolio-case-company">{item.period}<span className="portfolio-case-date">{item.date}</span></span><span>{item.title}</span>
+                            <span className="portfolio-case-company">{item.period}<span className="portfolio-case-date">{item.date}</span></span><span className="portfolio-case-title">{item.title}</span>
                             <span className="portfolio-case-toggle-mark" aria-hidden="true">＋</span>
                           </button>
                         </h4>
